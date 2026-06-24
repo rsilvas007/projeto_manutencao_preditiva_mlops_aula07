@@ -1,12 +1,12 @@
 {
-    "1_diferenca_git_local_e_remoto": "",
-    "2_importancia_rastreabilidade_em_mlops": "",
-    "3_o_que_e_versionamento_semantico": "",
-    "4_funcao_de_uma_tag_no_git": "",
-    "5_por_que_registrar_a_versao_do_modelo": "",
-    "6_por_que_registrar_a_versao_do_dataset": "",
-    "7_funcao_de_um_pull_request": "",
-    "8_cuidados_com_credenciais_e_permissoes": "",
-    "9_link_do_repositorio_remoto": "git@github.com:senaibras/aula-7.git",
-    "10_link_do_pull_request_ou_observacao": ""
+    "1_diferenca_git_local_e_remoto": "Git local mantém o histórico na máquina do desenvolvedor. O repositório remoto permite compartilhamento, colaboração e backup do projeto.",
+    "2_importancia_rastreabilidade_em_mlops": "Permite identificar qual código, dataset e modelo foram utilizados em cada versão do projeto.",
+    "3_o_que_e_versionamento_semantico": "É um padrão de versionamento no formato MAJOR.MINOR.PATCH para controlar a evolução do software.",
+    "4_funcao_de_uma_tag_no_git": "Marcar versões importantes do projeto para facilitar identificação e recuperação.",
+    "5_por_que_registrar_a_versao_do_modelo": "Para saber exatamente qual modelo foi treinado e disponibilizado.",
+    "6_por_que_registrar_a_versao_do_dataset": "Para garantir reprodutibilidade e rastreabilidade dos dados utilizados.",
+    "7_funcao_de_um_pull_request": "Permitir revisão de código antes da integração com a branch principal.",
+    "8_cuidados_com_credenciais_e_permissoes": "Não publicar senhas, tokens ou chaves privadas e controlar quem possui acesso de escrita.",
+    "9_link_do_repositorio_remoto": "git@github.com:rsilvas007/projeto_manutencao_preditiva_mlops_aula07.git",
+    "10_link_do_pull_request_ou_observacao": "Pull Request simulado localmente através da branch feature/atualiza-documentacao-governanca."
 }
